@@ -1,0 +1,30 @@
+{
+  "name": "land-permit-system",
+  "version": "1.0.0",
+  "description": "Land Permit Management System with Spring Boot backend and Next.js frontend",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd . && mvn spring-boot:run",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "npm run start:backend",
+    "start:backend": "cd . && mvn spring-boot:run",
+    "start:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd frontend && npm install",
+    "clean": "mvn clean && cd frontend && npm run build && rm -rf frontend/.next"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "land-permit",
+    "spring-boot",
+    "nextjs",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
+
